@@ -15,3 +15,9 @@ positive_numbers = arr[positive_mask]
 
 print("\nДодатні числа:")
 print(positive_numbers)
+
+# замінюємо всі від’ємні значення на нулі
+arr[arr < 0] = 0
+
+print("\nМасив після заміни від’ємних значень на нулі:")
+print(arr)
